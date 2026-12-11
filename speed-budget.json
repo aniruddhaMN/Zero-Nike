@@ -1,0 +1,5 @@
+{
+  "max_cumulative_layout_shift": 0.01,
+  "max_hero_photo_paint_ms": 2500,
+  "max_price_font_ready_ms": 1500
+}
